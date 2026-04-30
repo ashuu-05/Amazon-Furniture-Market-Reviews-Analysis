@@ -1,0 +1,19 @@
+# Large data files
+filtered/
+furniture_embeddings.npy
+furniture_embeddings.npy_checkpoint.npy
+furniture_review_insights.json
+furniture_insights_checkpoint.json
+
+# Environment and secrets
+.env
+*.env
+
+# Editor settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/

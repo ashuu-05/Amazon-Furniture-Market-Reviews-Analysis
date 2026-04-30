@@ -1,0 +1,214 @@
+{
+  "project": "P9.1 Customer Sentiment Analysis",
+  "category": "Furniture",
+  "analyst": "Student Analysis",
+  "date": "2025",
+  "dataset": {
+    "total_reviews": 86158,
+    "date_range": "2008-2015",
+    "success_rate": "97.2%"
+  },
+  "top_pain_points": [
+    [
+      "difficult assembly",
+      2312
+    ],
+    [
+      "poor quality",
+      903
+    ],
+    [
+      "cheap material",
+      887
+    ],
+    [
+      "missing parts",
+      796
+    ],
+    [
+      "misaligned holes",
+      692
+    ],
+    [
+      "unclear instructions",
+      520
+    ],
+    [
+      "color mismatch",
+      509
+    ],
+    [
+      "poor durability",
+      488
+    ],
+    [
+      "assembly time",
+      472
+    ],
+    [
+      "small size",
+      471
+    ],
+    [
+      "assembly difficulty",
+      466
+    ],
+    [
+      "shipping damage",
+      461
+    ],
+    [
+      "poor packaging",
+      429
+    ],
+    [
+      "color inaccuracy",
+      380
+    ],
+    [
+      "damaged packaging",
+      371
+    ],
+    [
+      "poor instructions",
+      349
+    ],
+    [
+      "low quality",
+      342
+    ],
+    [
+      "thin material",
+      334
+    ],
+    [
+      "missing hardware",
+      328
+    ],
+    [
+      "smaller than expected",
+      326
+    ]
+  ],
+  "top_positives": [
+    [
+      "easy assembly",
+      13954
+    ],
+    [
+      "sturdy build",
+      6328
+    ],
+    [
+      "looks great",
+      2935
+    ],
+    [
+      "attractive design",
+      2814
+    ],
+    [
+      "good quality",
+      2801
+    ],
+    [
+      "well made",
+      2145
+    ],
+    [
+      "great value",
+      2106
+    ],
+    [
+      "perfect fit",
+      2044
+    ],
+    [
+      "good value",
+      1713
+    ],
+    [
+      "very comfortable",
+      1680
+    ],
+    [
+      "looks nice",
+      1549
+    ],
+    [
+      "looks good",
+      1429
+    ],
+    [
+      "perfect size",
+      1282
+    ],
+    [
+      "great price",
+      1274
+    ],
+    [
+      "easy setup",
+      1199
+    ],
+    [
+      "good price",
+      1145
+    ],
+    [
+      "beautiful appearance",
+      1085
+    ],
+    [
+      "very sturdy",
+      1042
+    ],
+    [
+      "high quality",
+      997
+    ],
+    [
+      "great quality",
+      963
+    ]
+  ],
+  "sentiment_dist": {
+    "positive": 55379,
+    "mixed": 15968,
+    "negative": 14498,
+    "neutral": 313
+  },
+  "executive_summary": {
+    "market_opportunity_assessment": "The Amazon furniture market, based on 2008-2015 customer reviews, shows a significant and growing opportunity with a 260% increase in review volume and a consistently improving average rating. While a majority of customers express positive sentiment (64.3%), there are clear areas for differentiation by addressing common pain points.",
+    "key_findings": [
+      "The overall customer sentiment is predominantly positive, with 64.3% of 86,158 reviews being positive between 2008 and 2015.",
+      "Despite positive sentiment, significant pain points exist, with 'difficult assembly', 'poor quality', and 'cheap material' being frequently cited negative themes.",
+      "The average customer rating has shown consistent improvement, rising from 3.84 in 2008 to 4.15 in 2015, indicating evolving customer expectations and potential for higher satisfaction.",
+      "Key positive themes revolve around 'product quality', 'assembly quality', 'value for money', and 'product appearance', highlighting what customers appreciate.",
+      "Market growth is robust, evidenced by a 260% increase in review volume from 2008 to 2015, suggesting strong consumer interest and demand in the online furniture space."
+    ],
+    "critical_success_factors": [
+      "Ensuring high product quality and durability.",
+      "Simplifying and improving the assembly process with clear instructions and well-aligned parts.",
+      "Offering excellent value for money, balancing price with perceived quality.",
+      "Focusing on attractive product design and accurate representation of appearance."
+    ],
+    "areas_to_avoid": [
+      "Products with complex or difficult assembly requirements.",
+      "Perceived cheap materials or poor craftsmanship leading to low durability.",
+      "Issues related to shipping damage, poor packaging, or missing parts."
+    ],
+    "strategic_recommendations": [
+      "Invest in robust quality control and material sourcing to minimize 'poor quality' and 'cheap material' complaints.",
+      "Develop user-friendly assembly guides, potentially including video tutorials, and ensure precise manufacturing to avoid 'difficult assembly' and 'misaligned holes'.",
+      "Focus on creating visually appealing furniture that matches customer expectations for 'looks great' and 'attractive design'.",
+      "Implement strong packaging and shipping protocols to prevent 'shipping damage' and 'damaged packaging'."
+    ],
+    "next_steps_for_research": [
+      "Conduct a competitive analysis of existing furniture brands on Amazon, focusing on their product offerings, pricing, and customer review patterns.",
+      "Investigate current trends in furniture design, materials, and consumer preferences beyond the 2015 data.",
+      "Explore the feasibility and cost-effectiveness of implementing advanced assembly solutions or pre-assembly services."
+    ],
+    "overall_verdict": "The furniture market presents a strong opportunity for new entrants who can effectively address common customer frustrations around quality and assembly, while leveraging the growing online demand."
+  }
+}
